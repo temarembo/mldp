@@ -1,0 +1,3 @@
+# Adjust all absolute paths for another checkout. Install manually with crontab -e.
+# mkdir -p /Users/a-rembovski/Documents/ChatGPT/study/mldp/backend/hw4/logs
+*/5 * * * * cd /Users/a-rembovski/Documents/ChatGPT/study/mldp/backend/hw4 && /Users/a-rembovski/Documents/ChatGPT/study/mldp/backend/hw4/.venv/bin/python -m jobs.moderation_monitor >> /Users/a-rembovski/Documents/ChatGPT/study/mldp/backend/hw4/logs/moderation_monitor_cron.log 2>&1
