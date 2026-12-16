@@ -7,6 +7,7 @@
 - [ДЗ2: asyncio и threading](hw2/README.md).
 - [ДЗ3: PostgreSQL и предсказание по ID](hw3/README.md).
 - [ДЗ4: фоновая модерация, Outbox и Kafka](hw4/README.md).
+- [ДЗ5: Redis-кэш и закрытие объявлений](hw5/README.md).
 
 ## Окружение первого ДЗ
 
