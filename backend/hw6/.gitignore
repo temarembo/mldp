@@ -5,3 +5,4 @@ __pycache__/
 logs/
 logs-*.jsonl
 load/results/*.log
+!observability/screenshots/*.jpg
