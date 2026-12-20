@@ -1,0 +1,277 @@
+{
+  "name": "bulkhead8",
+  "requested_rate": 1000,
+  "duration": "30s",
+  "started_at": 1797729203.9252899,
+  "ended_at": 1797729234.970025,
+  "k6_exit_code": 99,
+  "recovery": {
+    "name": "bulkhead8",
+    "recovered": true,
+    "three_fast_successes_seconds": 0.25458758289460093,
+    "definition": "After k6 exits, three consecutive 200 replies below 500 ms, spaced 100 ms",
+    "observations": [
+      {
+        "after_stop_seconds": 0.036484874901361763,
+        "status": 200,
+        "latency_seconds": 0.006724791950546205
+      },
+      {
+        "after_stop_seconds": 0.14528695796616375,
+        "status": 200,
+        "latency_seconds": 0.006025457987561822
+      },
+      {
+        "after_stop_seconds": 0.25452437496278435,
+        "status": 200,
+        "latency_seconds": 0.0057182080345228314
+      }
+    ]
+  },
+  "metrics": {
+    "data_sent": {
+      "rate": 153270.65431670065,
+      "count": 4548239
+    },
+    "http_req_duration": {
+      "avg": 326.8959084856877,
+      "p(50)": 263.31051,
+      "p(95)": 697.6128047,
+      "p(99)": 919.8517152999999,
+      "max": 1685.326996
+    },
+    "http_req_waiting": {
+      "avg": 326.6751203910752,
+      "p(50)": 263.184684,
+      "p(95)": 697.4711232999999,
+      "p(99)": 919.3277133199999,
+      "max": 1685.181031
+    },
+    "http_req_receiving": {
+      "avg": 0.08324300106435491,
+      "p(50)": 0.025621,
+      "p(95)": 0.24267489999999992,
+      "p(99)": 0.7471913799999992,
+      "max": 67.131414
+    },
+    "vus_max": {
+      "max": 500,
+      "value": 500,
+      "min": 212
+    },
+    "iterations": {
+      "count": 26307,
+      "rate": 886.5169801124003
+    },
+    "http_req_failed": {
+      "passes": 21073,
+      "fails": 5234,
+      "value": 0.8010415478769909
+    },
+    "slo_5xx": {
+      "passes": 21073,
+      "fails": 5234,
+      "thresholds": {
+        "rate<=0.005": true
+      },
+      "value": 0.8010415478769909
+    },
+    "http_reqs": {
+      "count": 26307,
+      "rate": 886.5169801124003
+    },
+    "iteration_duration": {
+      "max": 1693.280982,
+      "avg": 332.64460400631054,
+      "p(50)": 263.768639,
+      "p(95)": 698.4699431999998,
+      "p(99)": 926.25455138
+    },
+    "http_req_duration{expected_response:true}": {
+      "avg": 126.6921489585398,
+      "p(50)": 38.8190395,
+      "p(95)": 578.8521833,
+      "p(99)": 921.2801744299999,
+      "max": 1685.326996
+    },
+    "dropped_iterations": {
+      "count": 3693,
+      "rate": 124.45004020052056,
+      "thresholds": {
+        "count==0": true
+      }
+    },
+    "data_received": {
+      "count": 6074867,
+      "rate": 204716.33965957645
+    },
+    "vus": {
+      "value": 67,
+      "min": 29,
+      "max": 500
+    },
+    "checks": {
+      "passes": 5234,
+      "fails": 21073,
+      "thresholds": {
+        "rate==1": true
+      },
+      "value": 0.19895845212300908
+    },
+    "slo_latency_bad": {
+      "passes": 7196,
+      "fails": 19111,
+      "thresholds": {
+        "rate<=0.01": true
+      },
+      "value": 0.27353936214695707
+    },
+    "http_req_blocked": {
+      "avg": 0.04348001558520473,
+      "p(50)": 0.003557,
+      "p(95)": 0.034886599999999976,
+      "p(99)": 1.00774776,
+      "max": 52.714935
+    },
+    "http_req_connecting": {
+      "avg": 0.027935250845782498,
+      "p(50)": 0,
+      "p(95)": 0,
+      "p(99)": 0.7909222199999988,
+      "max": 43.159805
+    },
+    "http_req_tls_handshaking": {
+      "avg": 0,
+      "p(50)": 0,
+      "p(95)": 0,
+      "p(99)": 0,
+      "max": 0
+    },
+    "http_req_sending": {
+      "avg": 0.13754509354924413,
+      "p(50)": 0.015213,
+      "p(95)": 0.2856132999999999,
+      "p(99)": 2.183821859999995,
+      "max": 65.153557
+    },
+    "successful_request_duration": {
+      "p(95)": 578.8521833,
+      "p(99)": 921.2801744299999,
+      "max": 1685.326996,
+      "avg": 126.6921489585398,
+      "p(50)": 38.8190395
+    }
+  },
+  "prometheus": {
+    "cache_hit_ratio": [
+      {
+        "metric": {},
+        "value": [
+          1797729234.97,
+          "0.16428590476294966"
+        ]
+      }
+    ],
+    "api_cpu_cores": [
+      {
+        "metric": {
+          "instance": "host.docker.internal:8000",
+          "job": "api"
+        },
+        "value": [
+          1797729234.97,
+          "0.8914181370537545"
+        ]
+      }
+    ],
+    "pool_in_use_max": [
+      {
+        "metric": {
+          "instance": "host.docker.internal:8000",
+          "job": "api"
+        },
+        "value": [
+          1797729234.97,
+          "5"
+        ]
+      }
+    ],
+    "acquire_p99_seconds": [
+      {
+        "metric": {},
+        "value": [
+          1797729234.97,
+          "0.4938407889298777"
+        ]
+      }
+    ],
+    "pool_acquire_failures": [
+      {
+        "metric": {},
+        "value": [
+          1797729234.97,
+          "15049.720763233483"
+        ]
+      }
+    ],
+    "pool_waiters_max": [
+      {
+        "metric": {
+          "instance": "host.docker.internal:8000",
+          "job": "api"
+        },
+        "value": [
+          1797729234.97,
+          "195"
+        ]
+      }
+    ],
+    "loop_lag_max_seconds": [
+      {
+        "metric": {
+          "instance": "host.docker.internal:8000",
+          "job": "api"
+        },
+        "value": [
+          1797729234.97,
+          "0.14795720796100795"
+        ]
+      }
+    ],
+    "model_peak": [
+      {
+        "metric": {
+          "instance": "host.docker.internal:8000",
+          "job": "api"
+        },
+        "value": [
+          1797729234.97,
+          "8"
+        ]
+      }
+    ],
+    "model_rejected": [
+      {
+        "metric": {
+          "instance": "host.docker.internal:8000",
+          "job": "api"
+        },
+        "value": [
+          1797729234.97,
+          "7091.71112022979"
+        ]
+      }
+    ]
+  },
+  "promql": {
+    "cache_hit_ratio": "sum(increase(cache_requests_total{job=\"api\",result=\"hit\"}[31s]))/clamp_min(sum(increase(cache_requests_total{job=\"api\",result=~\"hit|miss|error\"}[31s])),1)",
+    "api_cpu_cores": "rate(app_process_cpu_seconds_total{job=\"api\"}[31s])",
+    "pool_in_use_max": "max_over_time(db_pool_connections_in_use{job=\"api\"}[31s])",
+    "acquire_p99_seconds": "histogram_quantile(.99,sum by(le)(rate(db_pool_acquire_duration_seconds_bucket{job=\"api\"}[31s])))",
+    "pool_acquire_failures": "sum(increase(db_pool_acquire_failures_total{job=\"api\"}[31s]))",
+    "pool_waiters_max": "max_over_time(db_pool_waiters{job=\"api\"}[31s])",
+    "loop_lag_max_seconds": "max_over_time(app_event_loop_lag_seconds{job=\"api\"}[31s])",
+    "model_peak": "max_over_time(model_in_flight{job=\"api\"}[31s])",
+    "model_rejected": "increase(model_rejected_total{job=\"api\"}[31s])"
+  }
+}

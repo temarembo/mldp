@@ -1,0 +1,116 @@
+{
+  "item_id": 1001,
+  "before": 200,
+  "redis_down_live": 200,
+  "redis_down_ready": {
+    "http": 200,
+    "body": {
+      "status": "degraded",
+      "dependencies": {
+        "postgres": "ok",
+        "redis": "unavailable"
+      }
+    }
+  },
+  "redis_down_prediction": 200,
+  "redis_down_close": 200,
+  "both_down_live": 200,
+  "both_down_ready": {
+    "http": 503,
+    "body": {
+      "status": "unavailable",
+      "dependencies": {
+        "postgres": "unavailable",
+        "redis": "unavailable"
+      }
+    }
+  },
+  "offline_unit_tests": {
+    "exit_code": 0,
+    "output": ".........................................................                [100%]\n57 passed, 142 deselected in 1.34s\n"
+  },
+  "restored_ready": {
+    "http": 200,
+    "body": {
+      "status": "ok",
+      "dependencies": {
+        "postgres": "ok",
+        "redis": "ok"
+      }
+    }
+  },
+  "closed_after_recovery": 409,
+  "restored_prediction": 200,
+  "trace": {
+    "trace_id": "hw6-e2e-efc74f62b831446ea24835aae110e2cb",
+    "created": {
+      "task_id": 1,
+      "status": "pending"
+    },
+    "result": {
+      "task_id": 1,
+      "status": "completed",
+      "is_violation": true,
+      "error_message": null
+    }
+  },
+  "trace_logs": {
+    "api": [
+      {
+        "time": "2026-12-20T01:16:37.851868+00:00",
+        "level": "INFO",
+        "logger": "api",
+        "trace_id": "hw6-e2e-efc74f62b831446ea24835aae110e2cb",
+        "message": "moderation.task.created",
+        "event_id": "61a4170f-d62e-4220-9a9d-ea411db126c9",
+        "task_id": 1,
+        "item_id": 1000
+      },
+      {
+        "time": "2026-12-20T01:16:37.855844+00:00",
+        "level": "INFO",
+        "logger": "api",
+        "trace_id": "hw6-e2e-efc74f62b831446ea24835aae110e2cb",
+        "message": "request.completed",
+        "method": "POST",
+        "path": "/async_predict",
+        "status": 202,
+        "duration_ms": 19.939
+      }
+    ],
+    "relay": [
+      {
+        "time": "2026-12-20T01:16:38.423727+00:00",
+        "level": "INFO",
+        "logger": "__main__",
+        "trace_id": "hw6-e2e-efc74f62b831446ea24835aae110e2cb",
+        "message": "outbox.published",
+        "event_id": "61a4170f-d62e-4220-9a9d-ea411db126c9",
+        "item_id": 1000
+      }
+    ],
+    "worker": [
+      {
+        "time": "2026-12-20T01:16:38.424837+00:00",
+        "level": "INFO",
+        "logger": "__main__",
+        "trace_id": "hw6-e2e-efc74f62b831446ea24835aae110e2cb",
+        "message": "moderation.received"
+      },
+      {
+        "time": "2026-12-20T01:16:38.505297+00:00",
+        "level": "INFO",
+        "logger": "__main__",
+        "trace_id": "hw6-e2e-efc74f62b831446ea24835aae110e2cb",
+        "message": "moderation.completed",
+        "event_id": "61a4170f-d62e-4220-9a9d-ea411db126c9",
+        "task_id": 1,
+        "item_id": 1000
+      }
+    ]
+  },
+  "offline_unit_tests_final": {
+    "exit_code": 0,
+    "output": "..........................................................               [100%]\n58 passed, 142 deselected in 0.66s\n"
+  }
+}

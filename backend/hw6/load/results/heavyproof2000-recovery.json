@@ -1,0 +1,23 @@
+{
+  "name": "heavyproof2000",
+  "recovered": true,
+  "three_fast_successes_seconds": 0.2585962499724701,
+  "definition": "After k6 exits, three consecutive 200 replies below 500 ms, spaced 100 ms",
+  "observations": [
+    {
+      "after_stop_seconds": 0.03945783292874694,
+      "status": 200,
+      "latency_seconds": 0.007240790990181267
+    },
+    {
+      "after_stop_seconds": 0.14798108290415257,
+      "status": 200,
+      "latency_seconds": 0.005697624990716577
+    },
+    {
+      "after_stop_seconds": 0.25853383296635,
+      "status": 200,
+      "latency_seconds": 0.005512041971087456
+    }
+  ]
+}

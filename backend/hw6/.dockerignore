@@ -1,0 +1,11 @@
+.venv
+.git
+__pycache__
+**/__pycache__
+.pytest_cache
+logs
+load/results
+observability/screenshots
+.env
+.env.*
+logs-*.jsonl
