@@ -1,0 +1,82 @@
+{
+  "demo": [
+    {
+      "step": "ready",
+      "status": "ok",
+      "dependencies": {
+        "postgres": "ok",
+        "redis": "ok"
+      },
+      "item_id": 1002
+    },
+    {
+      "step": "accepted",
+      "http": 202,
+      "trace_id": "demo-344033ca772f",
+      "task_id": 2,
+      "status": "pending"
+    },
+    {
+      "step": "kafka",
+      "topic": "moderation.requests",
+      "partition": 0,
+      "offset": 1,
+      "trace_id": "demo-344033ca772f",
+      "item_id": 1002,
+      "task_id": 2,
+      "event_id": "fde42d13-fa7d-48dc-ba62-5b1a8d113048",
+      "created_at": "2026-12-22T16:58:53.644564+00:00"
+    },
+    {
+      "step": "result",
+      "http": 200,
+      "task_id": 2,
+      "status": "completed",
+      "is_violation": true,
+      "error_message": null
+    },
+    {
+      "step": "cache",
+      "hits_before": 185496,
+      "hits_after": 185497,
+      "task_id": 2
+    },
+    {
+      "step": "closed",
+      "item_id": 1002,
+      "is_closed": true,
+      "result_http": 404
+    }
+  ],
+  "logs": [
+    {
+      "time": "2026-12-22T16:58:53.621270+00:00",
+      "level": "INFO",
+      "logger": "api",
+      "trace_id": "demo-344033ca772f",
+      "message": "moderation.task.created",
+      "event_id": "fde42d13-fa7d-48dc-ba62-5b1a8d113048",
+      "task_id": 2,
+      "item_id": 1002
+    },
+    {
+      "time": "2026-12-22T16:58:54.326117+00:00",
+      "level": "INFO",
+      "logger": "__main__",
+      "trace_id": "demo-344033ca772f",
+      "message": "outbox.published",
+      "event_id": "fde42d13-fa7d-48dc-ba62-5b1a8d113048",
+      "item_id": 1002
+    },
+    {
+      "time": "2026-12-22T16:58:54.525059+00:00",
+      "level": "INFO",
+      "logger": "__main__",
+      "trace_id": "demo-344033ca772f",
+      "message": "moderation.completed",
+      "event_id": "fde42d13-fa7d-48dc-ba62-5b1a8d113048",
+      "task_id": 2,
+      "item_id": 1002
+    }
+  ]
+}
