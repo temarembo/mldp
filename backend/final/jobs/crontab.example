@@ -1,0 +1,3 @@
+# Replace /opt/moderation with the absolute path to backend/final. Create logs/ first.
+*/5 * * * * cd /opt/moderation && .venv/bin/python -m jobs.moderation_monitor >> logs/monitor-cron.jsonl 2>&1
+17 3 * * * cd /opt/moderation && .venv/bin/python -m jobs.cleanup >> logs/cleanup.jsonl 2>&1

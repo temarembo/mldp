@@ -1,0 +1,23 @@
+{
+  "name": "warm2000",
+  "recovered": true,
+  "three_fast_successes_seconds": 0.2613314159680158,
+  "definition": "After k6 exits, three consecutive 200 replies below 500 ms, spaced 100 ms",
+  "observations": [
+    {
+      "after_stop_seconds": 0.03451316605787724,
+      "status": 200,
+      "latency_seconds": 0.0072249999502673745
+    },
+    {
+      "after_stop_seconds": 0.14411666605155915,
+      "status": 200,
+      "latency_seconds": 0.008939124993048608
+    },
+    {
+      "after_stop_seconds": 0.2612079579848796,
+      "status": 200,
+      "latency_seconds": 0.012036792002618313
+    }
+  ]
+}

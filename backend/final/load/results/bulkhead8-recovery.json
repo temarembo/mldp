@@ -1,0 +1,23 @@
+{
+  "name": "bulkhead8",
+  "recovered": true,
+  "three_fast_successes_seconds": 0.4787014579633251,
+  "definition": "After k6 exits, three consecutive 200 replies below 500 ms, spaced 100 ms",
+  "observations": [
+    {
+      "after_stop_seconds": 0.2546697499928996,
+      "status": 200,
+      "latency_seconds": 0.22618633299134672
+    },
+    {
+      "after_stop_seconds": 0.3635123329004273,
+      "status": 200,
+      "latency_seconds": 0.003815875039435923
+    },
+    {
+      "after_stop_seconds": 0.4786622499814257,
+      "status": 200,
+      "latency_seconds": 0.010343624977394938
+    }
+  ]
+}

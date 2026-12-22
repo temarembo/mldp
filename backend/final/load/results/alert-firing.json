@@ -1,0 +1,20 @@
+{
+  "status": "success",
+  "data": {
+    "alerts": [
+      {
+        "labels": {
+          "alertname": "SimplePredictErrorBudgetBurn",
+          "severity": "critical"
+        },
+        "annotations": {
+          "description": "Check model errors/timeouts, Redis errors and DB pool acquisition.",
+          "summary": "SimplePredict availability error budget burns over 14.4x on both windows"
+        },
+        "state": "firing",
+        "activeAt": "2026-12-22T16:57:05.121313592Z",
+        "value": "4.1218152120037814e+01"
+      }
+    ]
+  }
+}

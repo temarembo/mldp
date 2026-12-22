@@ -1,0 +1,23 @@
+{
+  "name": "cold50",
+  "recovered": true,
+  "three_fast_successes_seconds": 0.2660069999983534,
+  "definition": "After k6 exits, three consecutive 200 replies below 500 ms, spaced 100 ms",
+  "observations": [
+    {
+      "after_stop_seconds": 0.03776174993254244,
+      "status": 200,
+      "latency_seconds": 0.0062640419928357005
+    },
+    {
+      "after_stop_seconds": 0.1515501249814406,
+      "status": 200,
+      "latency_seconds": 0.010249917046166956
+    },
+    {
+      "after_stop_seconds": 0.2658342079957947,
+      "status": 200,
+      "latency_seconds": 0.012144292006269097
+    }
+  ]
+}

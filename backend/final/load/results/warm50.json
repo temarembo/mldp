@@ -1,0 +1,251 @@
+{
+  "name": "warm50",
+  "requested_rate": 50,
+  "duration": "30s",
+  "started_at": 1797958335.987972,
+  "ended_at": 1797958366.534955,
+  "k6_exit_code": 0,
+  "recovery": {
+    "name": "warm50",
+    "recovered": true,
+    "three_fast_successes_seconds": 0.2508520419942215,
+    "definition": "After k6 exits, three consecutive 200 replies below 500 ms, spaced 100 ms",
+    "observations": [
+      {
+        "after_stop_seconds": 0.03291945799719542,
+        "status": 200,
+        "latency_seconds": 0.005198583006858826
+      },
+      {
+        "after_stop_seconds": 0.139843791956082,
+        "status": 200,
+        "latency_seconds": 0.006717249983921647
+      },
+      {
+        "after_stop_seconds": 0.25080200005322695,
+        "status": 200,
+        "latency_seconds": 0.009826915920712054
+      }
+    ]
+  },
+  "metrics": {
+    "http_req_tls_handshaking": {
+      "p(50)": 0,
+      "p(95)": 0,
+      "p(99)": 0,
+      "max": 0,
+      "avg": 0
+    },
+    "http_req_failed": {
+      "passes": 0,
+      "fails": 1501,
+      "value": 0
+    },
+    "http_req_connecting": {
+      "avg": 0.08844504863424385,
+      "p(50)": 0,
+      "p(95)": 0.753221,
+      "p(99)": 1.941782,
+      "max": 6.183271
+    },
+    "data_sent": {
+      "count": 259524,
+      "rate": 8648.942816545175
+    },
+    "vus_max": {
+      "value": 100,
+      "min": 100,
+      "max": 100
+    },
+    "http_reqs": {
+      "rate": 50.022592005495866,
+      "count": 1501
+    },
+    "http_req_waiting": {
+      "p(50)": 6.810662,
+      "p(95)": 13.105309,
+      "p(99)": 15.363138,
+      "max": 45.968,
+      "avg": 7.372160894070612
+    },
+    "http_req_duration": {
+      "max": 46.148461,
+      "avg": 7.553484203197873,
+      "p(50)": 6.963242,
+      "p(95)": 13.447686,
+      "p(99)": 15.683393
+    },
+    "slo_latency_bad": {
+      "passes": 0,
+      "fails": 1501,
+      "thresholds": {
+        "rate<=0.01": false
+      },
+      "value": 0
+    },
+    "data_received": {
+      "count": 264937,
+      "rate": 8829.337413830819
+    },
+    "http_req_duration{expected_response:true}": {
+      "max": 46.148461,
+      "avg": 7.553484203197873,
+      "p(50)": 6.963242,
+      "p(95)": 13.447686,
+      "p(99)": 15.683393
+    },
+    "vus": {
+      "value": 1,
+      "min": 0,
+      "max": 1
+    },
+    "http_req_sending": {
+      "p(99)": 0.235795,
+      "max": 2.67338,
+      "avg": 0.057370990006662084,
+      "p(50)": 0.043418,
+      "p(95)": 0.131419
+    },
+    "slo_5xx": {
+      "passes": 0,
+      "fails": 1501,
+      "thresholds": {
+        "rate<=0.005": false
+      },
+      "value": 0
+    },
+    "successful_request_duration": {
+      "avg": 7.553484203197873,
+      "p(50)": 6.963242,
+      "p(95)": 13.447686,
+      "p(99)": 15.683393,
+      "max": 46.148461
+    },
+    "dropped_iterations": {
+      "count": 0,
+      "rate": 0,
+      "thresholds": {
+        "count==0": false
+      }
+    },
+    "iteration_duration": {
+      "avg": 8.14032280612925,
+      "p(50)": 7.446963,
+      "p(95)": 14.695211,
+      "p(99)": 17.424794,
+      "max": 46.742763
+    },
+    "http_req_blocked": {
+      "avg": 0.10814865489673549,
+      "p(50)": 0.009708,
+      "p(95)": 0.818598,
+      "p(99)": 2.154161,
+      "max": 6.380358
+    },
+    "iterations": {
+      "count": 1501,
+      "rate": 50.022592005495866
+    },
+    "checks": {
+      "passes": 1501,
+      "fails": 0,
+      "thresholds": {
+        "rate==1": false
+      },
+      "value": 1
+    },
+    "http_req_receiving": {
+      "avg": 0.12395231912058602,
+      "p(50)": 0.099043,
+      "p(95)": 0.244087,
+      "p(99)": 0.382256,
+      "max": 2.97501
+    }
+  },
+  "prometheus": {
+    "cache_hit_ratio": [
+      {
+        "metric": {},
+        "value": [
+          1797958366.535,
+          "1"
+        ]
+      }
+    ],
+    "api_cpu_cores": [
+      {
+        "metric": {
+          "instance": "host.docker.internal:8000",
+          "job": "api"
+        },
+        "value": [
+          1797958366.535,
+          "0.17282076000000005"
+        ]
+      }
+    ],
+    "pool_in_use_max": [
+      {
+        "metric": {
+          "instance": "host.docker.internal:8000",
+          "job": "api"
+        },
+        "value": [
+          1797958366.535,
+          "1"
+        ]
+      }
+    ],
+    "acquire_p99_seconds": [
+      {
+        "metric": {},
+        "value": [
+          1797958366.535,
+          "0.00099"
+        ]
+      }
+    ],
+    "pool_acquire_failures": [
+      {
+        "metric": {},
+        "value": [
+          1797958366.535,
+          "0"
+        ]
+      }
+    ],
+    "pool_waiters_max": [
+      {
+        "metric": {
+          "instance": "host.docker.internal:8000",
+          "job": "api"
+        },
+        "value": [
+          1797958366.535,
+          "0"
+        ]
+      }
+    ],
+    "loop_lag_max_seconds": [
+      {
+        "metric": {
+          "instance": "host.docker.internal:8000",
+          "job": "api"
+        },
+        "value": [
+          1797958366.535,
+          "0.0015647919848561231"
+        ]
+      }
+    ]
+  },
+  "promql": {
+    "cache_hit_ratio": "sum(increase(cache_requests_total{job=\"api\",result=\"hit\"}[30s]))/clamp_min(sum(increase(cache_requests_total{job=\"api\",result=~\"hit|miss|error\"}[30s])),1)",
+    "api_cpu_cores": "rate(app_process_cpu_seconds_total{job=\"api\"}[30s])",
+    "pool_in_use_max": "max_over_time(db_pool_connections_in_use{job=\"api\"}[30s])",
+    "acquire_p99_seconds": "histogram_quantile(.99,sum by(le)(rate(db_pool_acquire_duration_seconds_bucket{job=\"api\"}[30s])))",
+    "pool_acquire_failures": "sum(increase(db_pool_acquire_failures_total{job=\"api\"}[30s]))",
+    "pool_waiters_max": "max_over_time(db_pool_waiters{job=\"api\"}[30s])",
+    "loop_lag_max_seconds": "max_over_time(app_event_loop_lag_seconds{job=\"api\"}[30s])"
+  }
+}
